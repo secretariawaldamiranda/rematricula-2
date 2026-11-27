@@ -1,0 +1,12 @@
+*.[cC][sS][vV]
+!exemplos/dados-ficticios.csv
+*.docx
+*.xlsx
+*.xls
+*.pdf
+*.zip
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
